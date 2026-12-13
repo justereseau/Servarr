@@ -1,6 +1,6 @@
 name: Jellyfin
 origin: jellyfin/jellyfin
-version: v10.11.11
+version: v12.4
 datasource: github-releases
 # Off unless the manifest sets CORECLR_ENABLE_PROFILING and DOTNET_STARTUP_HOOKS
 otel:
