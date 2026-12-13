@@ -1,3 +1,4 @@
 name: Sonarr
 origin: Sonarr/Sonarr
-version: v6.4.4.10685
+version: v4.0.20.3014
+datasource: github-releases
