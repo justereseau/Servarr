@@ -1,0 +1,22 @@
+name: Build Jellyfin
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/Build-And-Push.yaml
+      - ".github/workflows/Jellyfin.yml"
+      - "Jellyfin/**"
+  pull_request:
+    paths:
+      - ".github/workflows/Jellyfin.yml"
+      - "Jellyfin/**"
+
+jobs:
+  release:
+    uses: ./.github/workflows/Build-And-Push.yaml
+    with:
+      app_name: Jellyfin
+      push: ${{ github.event_name != 'pull_request' }}
