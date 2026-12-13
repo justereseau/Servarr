@@ -43,6 +43,12 @@
       automerge: true,
     },
     {
+      // 1.20.0 dropped .NET 9: lift with Jellyfin 12 (.NET 10)
+      matchFileNames: ["Jellyfin/appconfig.yaml"],
+      matchDepNames: ["open-telemetry/opentelemetry-dotnet-instrumentation"],
+      allowedVersions: "<1.20.0",
+    },
+    {
       matchManagers: ["dockerfile"],
       matchUpdateTypes: ["minor", "patch"],
       automerge: false,
