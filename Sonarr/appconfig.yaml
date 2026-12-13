@@ -1,6 +1,4 @@
 name: Sonarr
 origin: Sonarr/Sonarr
 version: v4.0.20.3014
-# Sonarr pushes v5/v6 dev tags that have no release assets, and its v5 builds are
-# pre-releases: track stable releases, not tags. See ignoreUnstable in renovate.json5.
 datasource: github-releases

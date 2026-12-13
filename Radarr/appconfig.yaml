@@ -1,6 +1,7 @@
 name: Radarr
 origin: Radarr/Radarr
 version: v7.0.3.10918
+datasource: github-releases
 # Off unless the manifest sets CORECLR_ENABLE_PROFILING and DOTNET_STARTUP_HOOKS
 otel:
   origin: open-telemetry/opentelemetry-dotnet-instrumentation
