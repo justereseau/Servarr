@@ -70,7 +70,7 @@ RUN apt-get update && \
   > /etc/apt/sources.list.d/jellyfin.sources && \
   apt-get update && \
   apt-get install -y --no-install-recommends \
-  jellyfin-ffmpeg7 openssl locales libicu76 libfontconfig1 libfreetype6 libjemalloc2 \
+  jellyfin-ffmpeg8 openssl locales libicu76 libfontconfig1 libfreetype6 libjemalloc2 \
   fonts-wqy-zenhei fonts-wqy-microhei fonts-arphic-ukai fonts-arphic-uming fonts-noto-cjk \
   fonts-ipafont-mincho fonts-ipafont-gothic fonts-unfonts-core && \
   sed -i -e 's/# en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' /etc/locale.gen && locale-gen && \
