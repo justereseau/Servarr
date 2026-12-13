@@ -16,7 +16,9 @@
       customType: "jsonata",
       fileFormat: "yaml",
       managerFilePatterns: ["**/appconfig.yaml"],
-      matchStrings: ['[{ "depName": origin, "currentValue": version, "datasource": datasource }]'],
+      matchStrings: [
+        '[{ "depName": origin, "currentValue": version, "datasource": datasource }, otel.{ "depName": origin, "currentValue": version, "datasource": "github-releases" }]',
+      ],
       // Templates override extracted fields, so honour appconfig's datasource here.
       datasourceTemplate: "{{#if datasource}}{{{datasource}}}{{else}}github-tags{{/if}}",
       versioningTemplate: "loose",
