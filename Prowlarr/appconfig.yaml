@@ -1,6 +1,6 @@
 name: Prowlarr
 origin: Prowlarr/Prowlarr
-version: v3.1.0.5799
+version: v3.2.1.5871
 datasource: github-releases
 # Off unless the manifest sets CORECLR_ENABLE_PROFILING and DOTNET_STARTUP_HOOKS
 otel:
